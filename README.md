@@ -43,4 +43,4 @@ Version 3.0.5 was checked with simulated UI and crafting tests; live in-game beh
 
 SHA-256: `5ba4803feab10c97b9d15060e7f6773b79cc97e81a78b3f5db3e9131137783ad`
 
-The installable archive contains `THIRD_PARTY_LICENSES.txt` with original notices and data-source attribution. Game item imagery in the illustrative previews belongs to its respective rights holders. Workbench is an unofficial community addon; it is not affiliated with Square Enix. Use of third-party automation may violate FFXI's rules.
+
