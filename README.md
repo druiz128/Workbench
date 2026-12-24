@@ -1,7 +1,7 @@
-# Workbench 3.0.5
+# Workbench 2.0
 
 
-**[Download Workbench 3.0.5](https://github.com/druiz128/Workbench/raw/main/Workbench_3.0.5.zip)** · Author: **Starx** · Windower command: `//wb`
+**[Download Workbench 2.0](https://github.com/druiz128/Workbench/raw/main/Workbench%202.0/Workbench_2.0.zip)** · Author: **Starx** · Windower command: `//wb`
 
 Workbench combines crafting, skill-up planning, inventory management and desynthesis in one resizable interface.
 
@@ -13,7 +13,7 @@ Workbench combines crafting, skill-up planning, inventory management and desynth
 
 ### Interface previews
 
-*Rendered from the 3.0.5 interface with illustrative inventory and queue data; not live gameplay screenshots.*
+*Original interface previews, retained for the 2.0 release with illustrative inventory and queue data; not live gameplay screenshots.*
 
 | Crafting and materials | Desynthesis catalog |
 | :---: | :---: |
@@ -36,11 +36,11 @@ Workbench combines crafting, skill-up planning, inventory management and desynth
 2. Load the addon using `//lua load Workbench`.
 3. Use `//wb` to open the interface. See the included `README.txt` for commands, settings and safety notes.
 
-Version 3.0.5 was checked with simulated UI and crafting tests; live in-game behavior still needs verification. Review auto-sell, auto-drop and auto-desynth settings before starting.
+Version 2.0 is the renumbered and cleaned build; its underlying interface was checked with simulated UI and crafting tests; live in-game behavior still needs verification. Review auto-sell, auto-drop and auto-desynth settings before starting.
 
 
 ### Release integrity and credits
 
-SHA-256: `5ba4803feab10c97b9d15060e7f6773b79cc97e81a78b3f5db3e9131137783ad`
+SHA-256: `85cdb60fc0b09ad9d86dce33a2288dcdf091712317899f4863e56dfe1e27d9a`
 
 
